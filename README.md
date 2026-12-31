@@ -33,7 +33,7 @@
 
 </details>
 
-웹으로 보낸 의견은 공개되지 않아요. 운영자 두 명이 90일 동안 확인할 수 있어요. 이름, 연락처, 실제 금융 내역, 로그인 키, 초대 링크는 적지 마세요.
+웹으로 보낸 의견은 공개되지 않아요. 운영자만 90일 동안 확인할 수 있어요. 이름, 연락처, 실제 금융 내역, 로그인 키, 초대 링크는 적지 마세요.
 
 다른 사용자와 공개적으로 이야기하고 싶으면 GitHub에 로그인해 주세요. [GitHub 공개 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [공개 오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml) · [다른 의견 보기](https://github.com/CHOIGOYO/moa-feedback/issues)
 
