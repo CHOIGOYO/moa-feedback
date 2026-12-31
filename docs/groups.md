@@ -69,6 +69,6 @@
 
 [처음 사용하기](../README.md) · [ChatGPT 연결](chat.md#chatgpt) · [Claude 연결](chat.md#claude)
 
-[사용 후기와 기능 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml)
+**[MOA 웹에서 의견 보내기](https://moa-groups-vault-1ae55382731f.choigoyo-q7.workers.dev/#feedback)** · GitHub 계정이나 MOA 로그인 없이 이용할 수 있어요.
 
-이곳에 작성한 의견은 누구나 볼 수 있어요. 실제 금액, 이름, 계좌 정보, 초대 링크, 로그인 키는 가상의 예시로 바꾸거나 빼 주세요.
+[GitHub 공개 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [공개 오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml) · GitHub에 작성한 글은 누구나 볼 수 있어요. 개인정보나 실제 거래 내역을 올리지 마세요.

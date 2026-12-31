@@ -10,11 +10,17 @@
 
 ## 써 보니 어떠셨나요?
 
-[사용 후기와 기능 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml) · [다른 의견 보기](https://github.com/CHOIGOYO/moa-feedback/issues)
+**[MOA 웹에서 의견 보내기](https://moa-groups-vault-1ae55382731f.choigoyo-q7.workers.dev/#feedback)** · GitHub 계정이나 MOA 로그인 없이 이용할 수 있어요.
 
-“커피값을 고치려는데 취소 버튼을 찾기 어려웠어요”처럼 **무엇을 하다가 어디에서 막혔는지** 한 줄만 남겨도 도움이 돼요. GitHub에 로그인한 뒤 제목과 의견을 적고 제출하세요.
+1. 위 링크를 누르거나 MOA 로그인 화면 아래에서 **의견 보내기**를 누르세요. 로그인한 상태라면 **☰ 가계부 목록 → 의견 보내기**로 열 수 있어요.
+2. **개선 제안**, **오류 신고**, **기타 의견** 중 하나를 고르고 어떤 화면에서 무엇을 하다가 막혔는지 적어 주세요.
+3. **보내기**를 누르고 “의견을 보냈어요”가 보이면 접수된 거예요.
 
-> **피드백은 공개됩니다.** 실제 가계부 화면, 이름, 계좌 정보, 로그인 키, 초대 링크, 연결 번호를 올리지 마세요. 보안 문제는 [비공개로 제보해 주세요](SECURITY.md).
+웹으로 보낸 의견은 공개되지 않아요. 운영자 두 명이 90일 동안 확인할 수 있어요. 이름, 연락처, 실제 금융 내역, 로그인 키, 초대 링크는 적지 마세요.
+
+다른 사용자와 공개적으로 이야기하고 싶으면 GitHub에 로그인해 주세요. [GitHub 공개 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [공개 오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml) · [다른 의견 보기](https://github.com/CHOIGOYO/moa-feedback/issues)
+
+> 보안 문제는 [비공개 보안 제보](SECURITY.md)를 이용하세요.
 
 <details>
 <summary>휴대폰으로 열기 · QR 코드 보기</summary>
@@ -145,6 +151,6 @@
 
 ---
 
-[사용 후기와 기능 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml)
+**[MOA 웹에서 의견 보내기](https://moa-groups-vault-1ae55382731f.choigoyo-q7.workers.dev/#feedback)** · GitHub 계정이나 MOA 로그인 없이 이용할 수 있어요.
 
-이곳에 작성한 의견은 누구나 볼 수 있어요. 실제 금액, 이름, 계좌 정보, 초대 링크, 로그인 키는 가상의 예시로 바꾸거나 빼 주세요.
+[GitHub 공개 제안](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=feedback.yml) · [공개 오류 신고](https://github.com/CHOIGOYO/moa-feedback/issues/new?template=bug.yml) · GitHub에 작성한 글은 누구나 볼 수 있어요. 개인정보나 실제 거래 내역을 올리지 마세요.
