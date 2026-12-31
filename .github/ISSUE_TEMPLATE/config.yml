@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 보안 문제 비공개 제보
+    url: https://github.com/CHOIGOYO/moa-feedback/security/advisories/new
+    about: 다른 사용자의 기록이 보이거나 보안 문제가 의심되면 공개 이슈 대신 이 경로를 사용하세요.
+  - name: MOA 사용 설명서
+    url: https://github.com/CHOIGOYO/moa-feedback#readme
+    about: 가입과 첫 기록, 친구와 정산하기, ChatGPT와 Claude 연결 방법을 확인하세요.

@@ -1,0 +1,36 @@
+name: 사용 후기와 기능 제안
+description: 편했던 점, 불편했던 순간, 있으면 좋은 기능을 알려 주세요.
+title: "[의견] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **제목과 내용은 인터넷에 공개됩니다.** 실제 지출, 이름, 연락처, 금융 정보나 화면 캡처는 올리지 마세요.
+        로그인 키, 초대 링크, 연결 번호, 승인 파일은 공유하지 마세요.
+        보안 문제는 [비공개 제보](https://github.com/CHOIGOYO/moa-feedback/security/advisories/new)를 이용하세요.
+  - type: dropdown
+    id: area
+    attributes:
+      label: 어떤 부분을 써 보셨나요?
+      options:
+        - 가입과 로그인
+        - 개인 가계부
+        - 그룹 초대와 정산
+        - ChatGPT 또는 Claude 연결
+        - 사용 설명서
+        - 기타
+  - type: textarea
+    id: experience
+    attributes:
+      label: 어떤 점이 좋았거나 아쉬웠나요?
+      description: 어떤 일을 하려 했는지와 느낀 점을 편하게 적어 주세요.
+      placeholder: 친구와 여행비를 나눌 때 결제한 사람도 체크해야 하는지 헷갈렸어요. 분담 금액 옆에 예시가 있으면 좋겠어요.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: 공개 전 확인
+      options:
+        - label: 누구나 볼 수 있는 글임을 이해했고, 개인정보와 실제 금융 내역, 비밀 정보를 뺐어요.
+          required: true

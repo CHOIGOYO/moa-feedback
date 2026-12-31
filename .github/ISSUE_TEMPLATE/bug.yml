@@ -1,0 +1,36 @@
+name: 오류 신고
+description: 버튼이 동작하지 않거나 예상과 다른 결과가 나올 때 알려 주세요.
+title: "[오류] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **이 신고는 공개됩니다.** 가상의 이름과 금액을 사용하고 실제 장부 캡처와 로그, 계좌 정보, 키, 초대 링크, 연결 번호, 승인 파일은 첨부하지 마세요.
+        다른 사람의 내역이 보이거나 보안 문제가 의심되면 여기서 중단하고 [비공개로 제보해 주세요](https://github.com/CHOIGOYO/moa-feedback/security/advisories/new).
+  - type: input
+    id: environment
+    attributes:
+      label: 어떤 기기와 앱을 썼나요?
+      placeholder: 안드로이드 휴대폰과 Chrome
+  - type: textarea
+    id: steps
+    attributes:
+      label: 어떤 순서로 눌렀나요?
+      description: 오류 직전까지 한 일을 짧게 적어 주세요.
+      placeholder: 내 가계부에서 ‘오늘 얼마 썼어?’를 눌렀어요.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 무엇을 기대했고 실제로 어떻게 됐나요?
+      placeholder: 오늘 지출 합계가 나올 줄 알았는데 아무 변화가 없었어요.
+    validations:
+      required: true
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: 공개 전 확인
+      options:
+        - label: 누구나 볼 수 있는 글임을 이해했고, 개인정보와 실제 금융 내역, 비밀 정보를 뺐어요.
+          required: true
