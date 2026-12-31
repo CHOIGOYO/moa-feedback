@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         **제목과 내용은 인터넷에 공개됩니다.** 실제 지출, 이름, 연락처, 금융 정보나 화면 캡처는 올리지 마세요.
-        로그인 키, 초대 링크, 연결 번호, 승인 파일은 공유하지 마세요.
+        로그인 키, 로그인용 QR, 복구 파일과 코드, 초대 링크, 연결 번호, 승인 파일은 공유하지 마세요.
         보안 문제는 [비공개 제보](https://github.com/CHOIGOYO/moa-feedback/security/advisories/new)를 이용하세요.
   - type: dropdown
     id: area
@@ -14,6 +14,7 @@ body:
       label: 어떤 부분을 써 보셨나요?
       options:
         - 가입과 로그인
+        - 키 복구와 보안 알림
         - 개인 가계부
         - 그룹 초대와 정산
         - ChatGPT 또는 Claude 연결

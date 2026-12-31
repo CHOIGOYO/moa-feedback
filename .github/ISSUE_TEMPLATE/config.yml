@@ -2,7 +2,7 @@ blank_issues_enabled: false
 contact_links:
   - name: MOA 웹에서 비공개 의견 보내기
     url: https://moa-groups-vault-1ae55382731f.choigoyo-q7.workers.dev/#feedback
-    about: GitHub 계정이나 MOA 로그인 없이 두 운영자에게 의견을 보내세요.
+    about: GitHub 계정이나 MOA 로그인 없이 의견을 보내세요. 운영자만 확인해요.
   - name: 보안 문제 비공개 제보
     url: https://github.com/CHOIGOYO/moa-feedback/security/advisories/new
     about: 다른 사용자의 기록이 보이거나 보안 문제가 의심되면 공개 이슈 대신 이 경로를 사용하세요.
