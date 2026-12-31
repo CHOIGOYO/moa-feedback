@@ -40,11 +40,11 @@
 > 보안 문제는 [비공개 보안 제보](SECURITY.md)를 이용하세요.
 
 <details>
-<summary>휴대폰으로 열기 · QR 코드 보기</summary>
+<summary>휴대폰으로 열기 · 공유용 QR 코드 보기</summary>
 
-<img src="docs/images/open-moa.png" width="210" alt="휴대폰으로 스캔하면 위 MOA 가입 및 로그인 주소가 열립니다.">
+<img src="docs/images/moa-feedback-card.png" width="420" alt="왼쪽은 MOA 웹, 오른쪽은 로그인 없이 의견을 보낼 수 있는 화면으로 연결되는 QR 코드입니다.">
 
-카메라로 코드를 비추고 화면에 뜨는 주소를 누르세요. 이 QR은 가입·로그인 화면을 열어요. 친구의 그룹에 들어가려면 친구가 보낸 초대 링크를 사용하세요.
+[공유용 이미지 열기](docs/images/moa-feedback-card.png) · 왼쪽 코드는 가입과 로그인, 오른쪽 코드는 의견 보내기 화면을 열어요. 그룹에 참여할 때는 친구가 보낸 초대 링크를 사용하세요.
 
 </details>
 
